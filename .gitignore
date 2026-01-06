@@ -1,0 +1,35 @@
+# R
+.Rhistory
+.Rapp.history
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+.Rproj.user/
+.Rcache/
+.Rcheck/
+*.Rcheck/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.bak
+*~
+
+# Outputs
+_out/
+*.html
+*.pdf
+
+# Cache e checkpoints
+*.cache
+checkpoint/
+*.checkpoint
+
